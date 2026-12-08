@@ -47,7 +47,7 @@ a{color:inherit}
 .intro-birds-background:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.58) 58%,rgba(0,0,0,.28))}
 .intro-birds-background .intro-copy{position:relative;z-index:1;width:min(100%,1100px);padding:0;background:transparent;border:0}
 .intro.section.intro-birds-background .intro-copy>.eyebrow{color:var(--accent);margin:0}
-.intro.section.intro-birds-background .intro-copy>h2{max-width:18ch;color:#fff;font:300 clamp(56px,9vw,124px)/.98 var(--serif);letter-spacing:-.035em;text-shadow:0 2px 28px rgba(0,0,0,.42);margin:16px 0 0}
+.intro.section.intro-birds-background .intro-copy>h2{max-width:18ch;color:#fff;font:300 clamp(54px,7.4vw,104px)/.98 var(--serif);letter-spacing:-.035em;text-shadow:0 2px 28px rgba(0,0,0,.42);margin:16px 0 0}
 .intro.section.intro-birds-background .intro-copy>h2 em{color:var(--accent);font-style:italic;font-weight:300}
 .feature-copy .eyebrow,.capabilities-heading .eyebrow,.about-copy .eyebrow{color:var(--accent)}
 .feature h2 em,.capabilities-heading h2 em,.about h2 em,.contact h2 em{color:var(--accent);font-weight:300}

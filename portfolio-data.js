@@ -8,13 +8,13 @@ window.PORTFOLIO = {
   "showreel": {
     "ai": {
       "title": "AI <em>Movie.</em>",
-      "description": "A world built frame by frame.",
+      "description": "AI-generated short film.",
       "src": "Fight-hero.mp4",
       "type": "video"
     },
     "wedding": {
       "title": "Wedding <em>Teasers.</em>",
-      "description": "Stories of two people, told with feeling.",
+      "description": "Wedding films and teasers.",
       "type": "youtube",
       "videos": [
         {
@@ -41,7 +41,7 @@ window.PORTFOLIO = {
     },
     "prewedding": {
       "title": "Pre-wedding <em>Teasers.</em>",
-      "description": "A little world of their own.",
+      "description": "Pre-wedding films and teasers.",
       "type": "youtube",
       "videos": [
         {
@@ -196,17 +196,17 @@ window.PORTFOLIO = {
     {
       "id": "commercials",
       "title": "Commercials",
-      "description": "Brand films, product stories and social-first visual campaigns.",
+      "description": "Brand films for food, fashion and retail.",
       "projects": [
         {
           "title": "Uber Eats Launch",
-          "description": "Video project.",
+          "description": "Uber Eats launch film.",
           "videoId": "GOVlnItgDXk",
           "aspectRatio": "16 / 9"
         },
         {
           "title": "Rimi Nayak",
-          "description": "Fashion and brand film.",
+          "description": "Fashion film for Rimi Nayak.",
           "href": "riminayak.html",
           "image": "rimi.png",
           "videoId": "7DN05qqWSvo",
@@ -214,7 +214,7 @@ window.PORTFOLIO = {
         },
         {
           "title": "Spacify",
-          "description": "A collection of commercial and social-first films.",
+          "description": "Commercial and social films for Spacify.",
           "href": "r.html",
           "image": "reels.png",
           "videoId": "3Xkhmkpkgxg",
@@ -222,7 +222,7 @@ window.PORTFOLIO = {
         },
         {
           "title": "Turtle",
-          "description": "Brand reels and campaign films.",
+          "description": "Turtle brand reels.",
           "href": "turtle.html",
           "image": "turtle.png",
           "videoId": "h10JM4QkF5w",
@@ -230,7 +230,7 @@ window.PORTFOLIO = {
         },
         {
           "title": "Turtle",
-          "description": "Brand reel.",
+          "description": "Turtle brand reel.",
           "href": "turtle.html",
           "image": "turtle.png",
           "videoId": "GtxUGHRSlYI",
@@ -238,7 +238,7 @@ window.PORTFOLIO = {
         },
         {
           "title": "Spacify",
-          "description": "Commercial visual storytelling.",
+          "description": "Spacify commercial film.",
           "href": "spacify.html",
           "image": "spacify.png",
           "videoId": "OM6LmPrAXyQ",
@@ -246,7 +246,7 @@ window.PORTFOLIO = {
         },
         {
           "title": "Mumuso",
-          "description": "Mumuso × Jessica — brand film.",
+          "description": "Mumuso × Jessica brand film.",
           "href": "mumuso.html",
           "image": "mumuso.png",
           "videoId": "LSJQhoILbIQ",
@@ -257,7 +257,7 @@ window.PORTFOLIO = {
     {
       "id": "weddings",
       "title": "Weddings",
-      "description": "Wedding films, teasers and reels shaped around the people and the moments.",
+      "description": "Wedding, engagement, cocktail and sangeet films.",
       "projects": [
         {
           "title": "Aakash Wedding Teaser",
@@ -268,77 +268,77 @@ window.PORTFOLIO = {
         },
         {
           "title": "Engagement Teaser",
-          "description": "Wedding film.",
+          "description": "",
           "href": "wedding.html",
           "image": "wedding1.png",
           "videoId": "-O9rBRM_XHA"
         },
         {
           "title": "Mohit Poorti Wedding Trailer",
-          "description": "Wedding film.",
+          "description": "",
           "href": "wedding.html",
           "image": "wedding.png",
           "videoId": "vB0dUQL-F6k"
         },
         {
           "title": "Sukanya & Sayak",
-          "description": "Wedding film.",
+          "description": "",
           "href": "wedding.html",
           "image": "wedding.png",
           "videoId": "j6KxpiUJJ1Y"
         },
         {
           "title": "Cocktail Teaser",
-          "description": "Wedding film.",
+          "description": "",
           "href": "wedding.html",
           "image": "wedding1.png",
           "videoId": "z3zSt4u9XDE"
         },
         {
           "title": "Esha Mrigank Wedding trailer",
-          "description": "Wedding film.",
+          "description": "",
           "href": "wedding.html",
           "image": "wedding.png",
           "videoId": "XO-e_1YaaW0"
         },
         {
           "title": "Sangeet Teaser",
-          "description": "Wedding film.",
+          "description": "",
           "href": "wedding.html",
           "image": "wedding.png",
           "videoId": "IWobv68gois"
         },
         {
           "title": "Ring Ceremony Trailer",
-          "description": "Wedding film.",
+          "description": "",
           "href": "wedding.html",
           "image": "wedding.png",
           "videoId": "ZXiaEOzeEtM"
         },
         {
           "title": "Shivani & Pawan",
-          "description": "Wedding film.",
+          "description": "",
           "href": "wedding.html",
           "image": "wedding.png",
           "videoId": "lZ8vpZghhG8"
         },
         {
           "title": "Sayantani & Debarshi",
-          "description": "Wedding film.",
+          "description": "",
           "href": "wedding.html",
           "image": "wedding1.png",
           "videoId": "Zy1IGA-aFNI"
         },
         {
           "title": "Rhea & Craig",
-          "description": "Wedding film.",
+          "description": "",
           "href": "wedding.html",
           "image": "wedding1.png",
           "videoId": "VjV4iJC-rBc"
         },
         {
           "title": "Upasana & Akash",
-          "description": "Wedding film.",
+          "description": "",
           "href": "wedding.html",
           "image": "wedding.png",
           "videoId": "lFbrmG26eos"
@@ -348,46 +348,46 @@ window.PORTFOLIO = {
     {
       "id": "pre-wedding",
       "title": "Pre-wedding",
-      "description": "Intimate films, playful moments and cinematic portraits before the wedding day.",
+      "description": "Pre-wedding films and teasers.",
       "projects": [
         {
           "title": "Pre-wedding Teaser Film",
-          "description": "Pre-wedding film.",
+          "description": "",
           "href": "Prewedding.html",
           "image": "prewedding.png",
           "videoId": "4kKi7kI1Sfw"
         },
         {
           "title": "Pre-wedding Teaser Film",
-          "description": "Pre-wedding film.",
+          "description": "",
           "href": "Prewedding.html",
           "image": "prewedding.png",
           "videoId": "-D1Pd4UsNr4"
         },
         {
           "title": "Suhena & Abhishek",
-          "description": "Pre-wedding film.",
+          "description": "",
           "href": "Prewedding.html",
           "image": "prewedding.png",
           "videoId": "D82sTEf8Yag"
         },
         {
           "title": "Pawan & Shivani",
-          "description": "Pre-wedding film.",
+          "description": "",
           "href": "Prewedding.html",
           "image": "prewedding.png",
           "videoId": "jWXZ7Knp0EI"
         },
         {
           "title": "Priyanka & Puneet",
-          "description": "Pre-wedding film.",
+          "description": "",
           "href": "Prewedding.html",
           "image": "prewedding.png",
           "videoId": "0bxzEQHPqH8"
         },
         {
           "title": "Sayantani & Debarshi",
-          "description": "Pre-wedding film.",
+          "description": "",
           "href": "Prewedding.html",
           "image": "prewedding.png",
           "videoId": "zztWIlzzVQ0"
@@ -397,7 +397,7 @@ window.PORTFOLIO = {
     {
       "id": "short-films",
       "title": "Short Films",
-      "description": "Narrative work and independent moving-image experiments.",
+      "description": "Short films and independent projects.",
       "projects": [
         {
           "title": "Hudhud",
@@ -421,32 +421,32 @@ window.PORTFOLIO = {
     {
       "id": "photography",
       "title": "Photography",
-      "description": "Personal projects, portraits and visual explorations, collected as photographic series.",
+      "description": "Portrait, product and personal photography.",
       "projects": [
         {
           "title": "Tri",
-          "description": "A photographic series.",
+          "description": "14 photographs",
           "href": "#gallery/tri",
           "image": "Tri/1.webp",
           "count": "14 photographs"
         },
         {
           "title": "Dreamer",
-          "description": "A photographic series.",
+          "description": "15 photographs",
           "href": "#gallery/dreamer",
           "image": "Dreamer/Dreamer-1.jpg",
           "count": "15 photographs"
         },
         {
           "title": "Untitled",
-          "description": "A photographic collection.",
+          "description": "52 photographs",
           "href": "#gallery/untitled",
           "image": "Untitled/1.webp",
           "count": "52 photographs"
         },
         {
           "title": "Uber Eats",
-          "description": "A visual project.",
+          "description": "12 photographs",
           "href": "#gallery/ubereats",
           "image": "ubereats/1.webp",
           "count": "12 photographs"

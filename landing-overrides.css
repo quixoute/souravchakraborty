@@ -45,8 +45,8 @@ a{color:inherit}
 .intro.section.intro-birds-background{position:relative;display:flex;align-items:center;min-height:60svh;overflow:hidden;isolation:isolate;padding:clamp(70px,9vw,130px) var(--pad);background:#080706}
 .intro-birds-background>.intro-birds{position:absolute;inset:0;z-index:-2;display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;margin:0;opacity:.82}
 .intro-birds-background:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.2) 72%)}
-.intro-birds-background .intro-copy{position:relative;z-index:1;width:min(100%,620px)}
-.intro-copy>p{max-width:42ch;color:rgba(242,238,232,.8);font-size:clamp(15px,1.5vw,19px);margin:0}
+.intro-birds-background .intro-copy{position:relative;z-index:1;width:min(100%,700px);padding:clamp(22px,4vw,40px);background:#11100f;border-left:3px solid var(--accent)}
+.intro-copy>p{max-width:42ch;color:#fff;font-size:clamp(22px,2.4vw,30px);line-height:1.3;margin:0}
 .feature-copy .eyebrow,.capabilities-heading .eyebrow,.about-copy .eyebrow{color:var(--accent)}
 .feature h2 em,.capabilities-heading h2 em,.about h2 em,.contact h2 em{color:var(--accent);font-weight:300}
 .feature{min-height:82svh;align-items:center;justify-content:flex-end}

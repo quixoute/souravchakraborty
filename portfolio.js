@@ -79,7 +79,7 @@
   button.textContent=muted?"SOUND OFF":"SOUND ON";
   button.setAttribute("aria-label",muted?"Turn video sound on":"Turn video sound off");
  });
- const route=$("#route-view"),mainSections=[$("#home"),$("#way-of-seeing"),$("#feature"),$("#about"),$("#contact")];
+ const route=$("#route-view"),mainSections=[$("#home"),$("#way-of-seeing"),$("#feature"),$("#capabilities"),$("#about"),$("#contact")];
  const imageCard=(p,catId,index)=>{
   const slug=p.title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"");
   const target=p.href||(p.videoId?"#film/"+catId+"/"+slug:"#work/"+catId);
@@ -248,7 +248,7 @@
   if(parts[0]==="gallery"&&parts[1]){showGallery(parts[1]);return}
   if(parts[0]==="film"&&parts[1]&&parts[2]){showFilm(parts[1],parts[2]);return}
   route.hidden=true;route.innerHTML="";mainSections.forEach(s=>s.hidden=false);
-  if(parts[0]==="about"||parts[0]==="contact")setTimeout(()=>$(parts[0]==="about"?"#about":"#contact").scrollIntoView({behavior:reduced?"auto":"smooth"}),0);
+  if(parts[0]==="about"||parts[0]==="contact"||parts[0]==="capabilities")setTimeout(()=>$(parts[0]==="about"?"#about":parts[0]==="contact"?"#contact":"#capabilities").scrollIntoView({behavior:reduced?"auto":"smooth"}),0);
   else if(parts[0]==="work")setTimeout(()=>$("#nav").scrollIntoView(),0);
  };
  addEventListener("hashchange",renderRoute);renderRoute();

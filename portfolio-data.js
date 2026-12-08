@@ -261,7 +261,7 @@ window.PORTFOLIO = {
       "projects": [
         {
           "title": "Aakash Wedding Teaser",
-          "description": "Wedding film.",
+          "description": "",
           "href": "wedding.html",
           "image": "wedding1.png",
           "videoId": "DKGj5EsTbfQ"
@@ -401,19 +401,19 @@ window.PORTFOLIO = {
       "projects": [
         {
           "title": "Hudhud",
-          "description": "A short film.",
+          "description": "",
           "videoId": "zLu3VQnFqaE"
         },
         {
           "title": "Light & Shadow",
-          "description": "A short film.",
+          "description": "",
           "href": "#project/light-and-shadow",
           "image": "31.jpg",
           "videoSrc": "short-film.webm"
         },
         {
           "title": "Come Across the Line",
-          "description": "A short film.",
+          "description": "",
           "videoId": "5ZmuUDrbpBs"
         }
       ]

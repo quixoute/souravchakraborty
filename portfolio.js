@@ -2,7 +2,11 @@
  const data=window.PORTFOLIO;if(!data)return;
  const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;\n const initTextMotion=()=>{if(reduced)return;const targets=$("h1,h2,h3,p,.eyebrow,.text-link,.contact-direct a,.process-list span,footer small");targets.forEach((el,i)=>{if(!el.classList.contains("text-motion")){el.classList.add("text-motion");el.style.setProperty("--text-delay",Math.min(i%5,4)*55+"ms")}});const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("is-in");io.unobserve(e.target)}}),{threshold:.12});targets.forEach(el=>io.observe(el));};\n initTextMotion();\n if(!reduced){let raf=0;addEventListener("scroll",()=>{if(raf)return;raf=requestAnimationFrame(()=>{raf=0;const rect=$("#capabilities")?.getBoundingClientRect();if(!rect||rect.bottom<0||rect.top>innerHeight)return;const shift=Math.max(-12,Math.min(12,(innerHeight/2-(rect.top+rect.height/2))*.025));$(".capability-card").forEach((el,i)=>el.style.setProperty("--parallax-y",Math.round(shift*(i%2?-.7:.7))+"px"))})},{passive:true});}
+ const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;\n const motionSelector="#way-of-seeing h2,#feature h2,#capabilities h2,#about h2,#contact h2,.category-tile";
+ const motionObserver=!reduced&&"IntersectionObserver" in window?new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-in");motionObserver.unobserve(entry.target)}}),{threshold:.12}):null;
+ const initMotion=(root=document)=>{$$(motionSelector,root).forEach((el,i)=>{if(el.classList.contains("motion-reveal"))return;el.classList.add("motion-reveal");el.style.setProperty("--motion-delay",Math.min(i%3,2)*70+"ms");if(reduced||!motionObserver)el.classList.add("is-in");else motionObserver.observe(el);});};
+ initMotion();
+ if(!reduced){let raf=0;addEventListener("scroll",()=>{if(raf)return;raf=requestAnimationFrame(()=>{raf=0;const rect=$("#capabilities")?.getBoundingClientRect();if(!rect||rect.bottom<0||rect.top>innerHeight)return;const shift=Math.max(-8,Math.min(8,(innerHeight/2-(rect.top+rect.height/2))*.018));$$(".capability-card").forEach((el,i)=>el.style.setProperty("--parallax-y",Math.round(shift*(i%2?-.7:.7))+"px"));});},{passive:true});}
  const nav=$("#nav"),menu=$("#mobile-menu"),toggle=$(".menu-toggle");
  const workWrap=$(".nav-work"),workTrigger=$(".nav-work-trigger");
  const closeWork=()=>{workWrap?.classList.remove("is-open");workTrigger?.setAttribute("aria-expanded","false")};
@@ -175,7 +179,7 @@
  const showPhotographyIndex=()=>{
   mainSections.forEach(s=>s.hidden=true);route.hidden=false;route.classList.add("photography-route");
   route.innerHTML=renderFloatingCanvas(["fashion","dreamer"],'<span>PHOTOGRAPHY / SELECTED WORK</span>');
-  bindFloatingGallery();scrollTo({top:0,behavior:reduced?"auto":"smooth"});return true;
+  bindFloatingGallery();initMotion(route);scrollTo({top:0,behavior:reduced?"auto":"smooth"});return true;
  };
  const showCategory=id=>{
   if(id==="photography")return showPhotographyIndex();
@@ -192,6 +196,7 @@
   route.innerHTML='<div class="category-showcase-page '+(id==="commercials"?"commercial-showcase-page":"")+'"><section class="category-feature">'+feature+'</section><button class="route-sound-toggle" type="button">SOUND OFF</button><div class="category-project-grid">'+remaining.map((p,i)=>imageCard(p,cat.id,i)).join("")+'</div></div>';
   bindRouteSound();
   initCategoryTilePlayback();
+  initMotion(route);
   scrollTo({top:0,behavior:reduced?"auto":"smooth"});return true;
  };
  const bindRouteSound=()=>{const b=$(".route-sound-toggle",route);if(!b)return;b.textContent=muted?"SOUND OFF":"SOUND ON";b.addEventListener("click",()=>{muted=!muted;localStorage.setItem("portfolioSound",muted?"off":"on");b.textContent=muted?"SOUND OFF":"SOUND ON";$("video",route).forEach(v=>{v.muted=muted;if(!muted)v.play().catch(()=>{});});$("iframe",route).forEach(f=>{f.contentWindow?.postMessage(JSON.stringify({event:"command",func:muted?"mute":"unMute",args:[]}),"*");});});};
@@ -227,7 +232,7 @@
    ? '<video class="film-detail-player" src="'+esc(project.videoSrc)+'" controls autoplay muted playsinline preload="metadata"></video>'
    : '<iframe class="film-detail-player" src="https://www.youtube-nocookie.com/embed/'+esc(project.videoId)+'?autoplay=1&controls=1&rel=0&modestbranding=1&playsinline=1" title="'+esc(project.title)+'" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
   route.innerHTML='<div class="route-inner film-detail"><a class="route-back" href="#work/'+esc(categoryId)+'">← BACK TO '+esc(cat.title.toUpperCase())+'</a><header class="route-heading"><p class="eyebrow">'+esc(cat.title.toUpperCase())+' / FILM</p><h1>'+esc(project.title)+'.</h1><p>'+esc(project.description||"")+'</p></header><div class="film-detail-frame">'+player+'</div></div>';
-  scrollTo({top:0,behavior:reduced?"auto":"smooth"});return true;
+  initMotion(route);scrollTo({top:0,behavior:reduced?"auto":"smooth"});return true;
  };
  const showGallery=id=>{
   const series=photoSeries[id];if(!series)return false;
@@ -239,7 +244,7 @@
  const showProject=id=>{
   if(id!=="light-and-shadow")return false;
   mainSections.forEach(s=>s.hidden=true);route.hidden=false;route.innerHTML='<div class="route-inner project-detail"><a class="route-back" href="#work/short-films">← BACK TO SHORT FILMS</a><p class="eyebrow">SHORT FILM</p><h1>Light &amp; Shadow.</h1><div class="detail-video"><video src="short-film.webm" controls autoplay muted playsinline preload="metadata"></video></div></div>';
-  scrollTo({top:0,behavior:reduced?"auto":"smooth"});return true;
+  initMotion(route);scrollTo({top:0,behavior:reduced?"auto":"smooth"});return true;
  };
  const renderRoute=()=>{
   const parts=decodeURIComponent(location.hash.slice(1)).split("/");

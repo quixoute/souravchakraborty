@@ -2,7 +2,7 @@
  const data=window.PORTFOLIO;if(!data)return;
  const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;\n const initTextMotion=()=>{if(reduced)return;const targets=$("h1,h2,h3,p,.eyebrow,.text-link,.contact-direct a,.process-list span,footer small");targets.forEach((el,i)=>{if(!el.classList.contains("text-motion")){el.classList.add("text-motion");el.style.setProperty("--text-delay",Math.min(i%5,4)*55+"ms")}});const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("is-in");io.unobserve(e.target)}}),{threshold:.12});targets.forEach(el=>io.observe(el));};\n initTextMotion();\n if(!reduced){let raf=0;addEventListener("scroll",()=>{if(raf)return;raf=requestAnimationFrame(()=>{raf=0;const rect=$("#capabilities")?.getBoundingClientRect();if(!rect||rect.bottom<0||rect.top>innerHeight)return;const shift=Math.max(-12,Math.min(12,(innerHeight/2-(rect.top+rect.height/2))*.025));$(".capability-card").forEach((el,i)=>el.style.setProperty("--parallax-y",Math.round(shift*(i%2?-.7:.7))+"px"))})},{passive:true});}
  const nav=$("#nav"),menu=$("#mobile-menu"),toggle=$(".menu-toggle");
  const workWrap=$(".nav-work"),workTrigger=$(".nav-work-trigger");
  const closeWork=()=>{workWrap?.classList.remove("is-open");workTrigger?.setAttribute("aria-expanded","false")};

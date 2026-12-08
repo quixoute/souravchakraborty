@@ -2,7 +2,8 @@
  const data=window.PORTFOLIO;if(!data)return;
  const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;\n const motionSelector="#way-of-seeing h2,#feature h2,#capabilities h2,#about h2,#contact h2,.category-tile";
+ const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const motionSelector="#way-of-seeing h2,#feature h2,#capabilities h2,#about h2,#contact h2,.category-tile";
  const motionObserver=!reduced&&"IntersectionObserver" in window?new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-in");motionObserver.unobserve(entry.target)}}),{threshold:.12}):null;
  const initMotion=(root=document)=>{$$(motionSelector,root).forEach((el,i)=>{if(el.classList.contains("motion-reveal"))return;el.classList.add("motion-reveal");el.style.setProperty("--motion-delay",Math.min(i%3,2)*70+"ms");if(reduced||!motionObserver)el.classList.add("is-in");else motionObserver.observe(el);});};
  initMotion();

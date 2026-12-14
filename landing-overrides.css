@@ -170,7 +170,6 @@ footer p{color:var(--muted)}
  top:50%;
  right:auto;
  bottom:auto;
- inset:auto;
  width:max(100%,177.78svh);
  height:max(100%,56.25vw);
  max-width:none;

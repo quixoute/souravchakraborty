@@ -419,6 +419,19 @@ window.PORTFOLIO = {
       ]
     },
     {
+      "id": "ai-films",
+      "title": "AI Films",
+      "description": "AI-generated films and visual experiments.",
+      "projects": [
+        {
+          "title": "AI Film",
+          "description": "AI-generated film.",
+          "videoId": "6I3g52va1GA",
+          "aspectRatio": "16 / 9"
+        }
+      ]
+    },
+    {
       "id": "photography",
       "title": "Photography",
       "description": "Portrait, product and personal photography.",

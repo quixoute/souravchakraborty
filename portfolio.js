@@ -19,7 +19,7 @@
  $(".menu-close").addEventListener("click",closeMenu);$$("a",menu).forEach(a=>a.addEventListener("click",closeMenu));addEventListener("keydown",e=>{if(e.key==="Escape")closeMenu()});
  addEventListener("scroll",()=>nav.classList.toggle("scrolled",scrollY>24),{passive:true});
  $("#year").textContent=new Date().getFullYear();
- const media=$("#showreel-media"),desc=$("#active-description"),counter=$("#showreel-counter"),buttons=$(".recent-item");
+ const media=$("#showreel-media"),desc=$("#active-description"),counter=$("#showreel-counter"),buttons=$$(".recent-item");
  let activeKey="ai",cycle={wedding:0,prewedding:0,short:0},currentVideo=$("#hero-video"),muted=localStorage.getItem("portfolioSound")!=="on",mediaRequest=0;
  const categoryEntries=(key)=>{
   const categoryId=key==="wedding"?"weddings":key==="prewedding"?"pre-wedding":key==="short"?"short-films":null;

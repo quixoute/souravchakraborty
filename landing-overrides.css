@@ -161,3 +161,19 @@ footer p{color:var(--muted)}
 .route-view .ai-films-page .category-feature__video{object-fit:contain;background:#050505}
 .route-view .ai-films-page .category-project-grid{display:none}
 @media(max-width:760px){.route-view .ai-films-page .category-feature{height:calc(100svh - 68px);min-height:360px}}
+
+/* YouTube hero embeds: override the generic .showreel-video sizing so the
+   iframe's cover dimensions and centering transform are applied together. */
+.showreel-media iframe.showreel-video{
+ position:absolute;
+ left:50%;
+ top:50%;
+ right:auto;
+ bottom:auto;
+ inset:auto;
+ width:max(100%,177.78svh);
+ height:max(100%,56.25vw);
+ max-width:none;
+ max-height:none;
+ transform:translate(-50%,-50%);
+}

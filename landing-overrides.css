@@ -146,3 +146,6 @@ footer p{color:var(--muted)}
 .capabilities-heading,.capability-card,.capability-card:nth-child(2),.capability-card:nth-child(4){--tilt:1deg}.capability-card:nth-child(1),.capability-card:nth-child(3){--tilt:-.7deg}
 @media(max-width:760px){.capability-card:nth-child(n){transform:translate3d(0,var(--parallax-y,0px),0);}.capability-card h3{max-width:16ch}.capabilities-heading{display:block}.capabilities-intro{margin-top:24px}}
 @media(prefers-reduced-motion:reduce){.motion-reveal{opacity:1;transform:none;transition:none}.capability-card{transform:none;will-change:auto}}
+
+/* Keep the recent-work selector clickable while the surrounding layout ignores pointer events. */
+.showreel-bottom .recent-works{pointer-events:auto}

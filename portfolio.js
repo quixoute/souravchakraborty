@@ -199,7 +199,7 @@
     :first.image?'<img class="category-feature__video" style="--media-ratio:'+esc(first.aspectRatio||"16 / 9")+'" src="'+esc(first.image)+'" alt="">':'';
   mainSections.forEach(s=>s.hidden=true);route.hidden=false;
   const remaining=cat.projects.slice(1);
-  route.innerHTML='<div class="category-showcase-page '+(id==="commercials"?"commercial-showcase-page":"")+'"><section class="category-feature">'+feature+'</section><button class="route-sound-toggle" type="button">SOUND OFF</button><div class="category-project-grid">'+remaining.map((p,i)=>imageCard(p,cat.id,i)).join("")+'</div></div>';
+  route.innerHTML='<div class="category-showcase-page '+(id==="commercials"?"commercial-showcase-page ":id==="ai-films"?"ai-films-page ":"")+'"><section class="category-feature">'+feature+'</section><button class="route-sound-toggle" type="button">SOUND OFF</button><div class="category-project-grid">'+remaining.map((p,i)=>imageCard(p,cat.id,i)).join("")+'</div></div>';
   bindRouteSound();
   initCategoryTilePlayback();
   initMotion(route);

@@ -22,6 +22,15 @@
  const media=$("#showreel-media"),desc=$("#active-description"),counter=$("#showreel-counter"),buttons=$$(".recent-item");
  let activeKey="ai",cycle={wedding:0,prewedding:0,short:0},currentVideo=$("#hero-video"),muted=localStorage.getItem("portfolioSound")!=="on",mediaRequest=0;
  const categoryEntries=(key)=>{
+  // The homepage showreel playlists are maintained in data.showreel[key].videos.
+  // Fall back to the category project list for older entries that have no showreel playlist.
+  const configured=data.showreel?.[key]?.videos;
+  if(Array.isArray(configured)&&configured.length){
+   return configured.filter(v=>v.id||v.src||v.videoId||v.videoSrc).map(v=>({
+    id:v.id||v.videoId||null,src:v.src||v.videoSrc||null,title:v.title||"Film",
+    type:(v.id||v.videoId)?"youtube":"video"
+   }));
+  }
   const categoryId=key==="wedding"?"weddings":key==="prewedding"?"pre-wedding":key==="short"?"short-films":null;
   const category=data.categories.find(c=>c.id===categoryId);
   return (category?.projects||[]).filter(p=>p.videoId||p.videoSrc).map(p=>({

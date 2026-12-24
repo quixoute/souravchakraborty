@@ -157,10 +157,10 @@ footer p{color:var(--muted)}
 .nav .work-dropdown a{position:relative;z-index:1;min-height:34px;display:flex;align-items:center}
 .nav .nav-work.is-open .work-dropdown{opacity:1;visibility:visible;transform:none;pointer-events:auto}
 .route-view .ai-films-page{background:#050505}
-.route-view .ai-films-page .category-feature{height:calc(100svh - 76px);min-height:420px;max-height:none;background:#050505}
-.route-view .ai-films-page .category-feature__video{object-fit:contain;background:#050505}
+.route-view .ai-films-page .category-feature{width:100%;height:auto;min-height:0;max-height:none;padding:104px 24px 52px;display:flex;align-items:center;justify-content:center;overflow:visible;background:#050505}
+.route-view .ai-films-page .category-feature__video{position:relative;inset:auto;display:block;width:min(100%,854px);height:auto;max-width:100%;max-height:none;aspect-ratio:16 / 9;object-fit:contain;background:#050505}
 .route-view .ai-films-page .category-project-grid{display:none}
-@media(max-width:760px){.route-view .ai-films-page .category-feature{height:calc(100svh - 68px);min-height:360px}}
+@media(max-width:760px){.route-view .ai-films-page .category-feature{padding:88px 18px 36px}.route-view .ai-films-page .category-feature__video{width:100%;height:auto;aspect-ratio:16 / 9}}
 
 /* YouTube hero embeds: override the generic .showreel-video sizing so the
    iframe's cover dimensions and centering transform are applied together. */

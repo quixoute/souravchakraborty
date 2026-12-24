@@ -157,9 +157,9 @@ footer p{color:var(--muted)}
 .nav .work-dropdown a{position:relative;z-index:1;min-height:34px;display:flex;align-items:center}
 .nav .nav-work.is-open .work-dropdown{opacity:1;visibility:visible;transform:none;pointer-events:auto}
 /* AI Films: two side-by-side video cards, inspired by the supplied editorial grid reference. */
-.route-view .ai-films-page{min-height:100svh;background:#070c0b;padding:118px 5vw 72px}
+.route-view .ai-films-page{min-height:100svh;background:#000;padding:118px 5vw 72px}
 .route-view .ai-films-page .category-project-grid{width:min(100%,1320px);margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;padding:0}
-.route-view .ai-films-page .category-tile{position:relative;display:block;min-width:0;aspect-ratio:16/9;overflow:hidden;background:#101615;border:1px solid rgba(255,255,255,.12)}
+.route-view .ai-films-page .category-tile{position:relative;display:block;min-width:0;aspect-ratio:16/9;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.12)}
 .route-view .ai-films-page .category-tile-media{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;border:0}
 .route-view .ai-films-page .category-tile-title{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;color:#fff;font-size:13px;letter-spacing:.04em;background:linear-gradient(transparent,rgba(0,0,0,.76));pointer-events:none}
 .route-view .ai-films-page .route-sound-toggle{position:fixed;right:22px;bottom:18px;z-index:20}

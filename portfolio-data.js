@@ -421,52 +421,59 @@ window.PORTFOLIO = {
     {
       "id": "ai-films",
       "title": "AI Lab",
-      "description": "AI-generated films, visual experiments and image studies.",
+      "description": "",
       "projects": [
         {
-          "title": "Father day",
-          "description": "Video project.",
-          "videoId": "sUB2Y7Rs8qY"
+          "title": "",
+          "description": "",
+          "videoId": "sUB2Y7Rs8qY",
+          "group": "Father's day - A story"
         },
         {
-          "title": "AI Film",
-          "description": "AI-generated film.",
+          "title": "",
+          "description": "",
           "videoId": "6I3g52va1GA",
-          "aspectRatio": "16 / 9"
+          "aspectRatio": "16 / 9",
+          "group": "Father's day - A story"
         },
         {
-          "title": "Portrait Study",
-          "description": "AI-generated fashion portrait study.",
+          "title": "",
+          "description": "",
           "image": "openart-image_1796499200889_e65687a5_1796499202139_df566013 (2).png",
           "href": "openart-image_1796499200889_e65687a5_1796499202139_df566013 (2).png",
-          "aspectRatio": "3 / 4"
+          "aspectRatio": "3 / 4",
+          "group": "Fashion / Editorial / Jewellery"
         },
         {
-          "title": "Serpent & Gold",
-          "description": "AI-generated jewellery editorial.",
+          "title": "",
+          "description": "",
           "image": "openart-image_1796507247428_6ed94337_1796507247870_5de4e333.jpg",
           "href": "openart-image_1796507247428_6ed94337_1796507247870_5de4e333.jpg",
-          "aspectRatio": "3 / 4"
+          "aspectRatio": "3 / 4",
+          "group": "Fashion / Editorial / Jewellery"
         },
         {
-          "title": "Jewellery Portrait",
-          "description": "AI-generated jewellery campaign portrait.",
+          "title": "",
+          "description": "",
           "image": "openart-image_1796508849540_9dbf32ea_1796508850158_88309160.png",
           "href": "openart-image_1796508849540_9dbf32ea_1796508850158_88309160.png",
-          "aspectRatio": "3 / 4"
+          "aspectRatio": "3 / 4",
+          "group": "Fashion / Editorial / Jewellery"
         },
         {
-          "title": "Editorial Study",
-          "description": "AI-generated visual editorial study.",
+          "title": "",
+          "description": "",
           "image": "hf_20261205_204317_4aabd79a-392e-42d7-b4f7-411aa85f6871.png",
           "href": "hf_20261205_204317_4aabd79a-392e-42d7-b4f7-411aa85f6871.png",
-          "aspectRatio": "3 / 4"
+          "aspectRatio": "3 / 4",
+          "group": "Fashion / Editorial / Jewellery"
         },
         {
-          "title": "AI Video Study",
-          "description": "AI-generated video experiment.",
+          "title": "",
+          "description": "",
           "videoSrc": "cgt-20261216030052-5xk6o.mp4",
-          "aspectRatio": "16 / 9"
+          "aspectRatio": "16 / 9",
+          "group": "Fashion / Editorial / Jewellery"
         }
       ]
     },

@@ -420,8 +420,8 @@ window.PORTFOLIO = {
     },
     {
       "id": "ai-films",
-      "title": "AI Films",
-      "description": "AI-generated films and visual experiments.",
+      "title": "AI Lab",
+      "description": "AI-generated films, visual experiments and image studies.",
       "projects": [
         {
           "title": "Father day",

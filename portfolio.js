@@ -101,7 +101,7 @@
   }else{
    mediaHtml='<img class="category-tile-media" src="'+esc(p.image||"")+'" alt="" loading="lazy">';
   }
-  return '<a class="category-tile" data-category-tile style="--tile-ratio:'+esc(p.aspectRatio||"16 / 9")+'" href="'+esc(target)+'">'+mediaHtml+'<span class="category-tile-title">'+esc(p.title)+'</span></a>';
+  return '<a class="category-tile" data-category-tile style="--tile-ratio:'+esc(p.aspectRatio||"16 / 9")+'" href="'+esc(target)+'">'+mediaHtml+(p.title?'<span class="category-tile-title">'+esc(p.title)+'</span>':'')+'</a>';
  };
  const photoSeries=data.photography||{
   tri:{title:"Tri",description:"A photographic series.",directory:"Tri",images:Array.from({length:14},(_,i)=>"Tri/"+(i+1)+".webp")},
@@ -201,7 +201,8 @@
   const isAiFilms=id==="ai-films";
   const remaining=isAiFilms?cat.projects:cat.projects.slice(1);
   const featureSection=isAiFilms?"":'<section class="category-feature">'+feature+'</section>';
-  route.innerHTML='<div class="category-showcase-page '+(id==="commercials"?"commercial-showcase-page ":isAiFilms?"ai-films-page ":"")+'">'+featureSection+'<button class="route-sound-toggle" type="button">SOUND OFF</button><div class="category-project-grid">'+remaining.map((p,i)=>imageCard(p,cat.id,i)).join("")+'</div></div>';
+  const projectsMarkup=isAiFilms?(()=>{const groups=[...new Set(remaining.map(p=>p.group||""))];return groups.map(group=>'<section class="ai-lab-group"><h2 class="ai-lab-group-title">'+esc(group)+'</h2><div class="category-project-grid">'+remaining.filter(p=>(p.group||"")===group).map((p,i)=>imageCard(p,cat.id,i)).join("")+'</div></section>').join("");})():'<div class="category-project-grid">'+remaining.map((p,i)=>imageCard(p,cat.id,i)).join("")+'</div>';
+   route.innerHTML='<div class="category-showcase-page '+(id==="commercials"?"commercial-showcase-page ":isAiFilms?"ai-films-page ":"")+'">'+featureSection+'<button class="route-sound-toggle" type="button">SOUND OFF</button>'+projectsMarkup+'</div>';
   bindRouteSound();
   initCategoryTilePlayback();
   initMotion(route);

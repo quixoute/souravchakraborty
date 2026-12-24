@@ -424,6 +424,11 @@ window.PORTFOLIO = {
       "description": "AI-generated films and visual experiments.",
       "projects": [
         {
+          "title": "Father day",
+          "description": "Video project.",
+          "videoId": "sUB2Y7Rs8qY"
+        },
+        {
           "title": "AI Film",
           "description": "AI-generated film.",
           "videoId": "6I3g52va1GA",

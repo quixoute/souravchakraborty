@@ -92,7 +92,7 @@
  const route=$("#route-view"),mainSections=[$("#home"),$("#way-of-seeing"),$("#feature"),$("#capabilities"),$("#about"),$("#contact")];
  const imageCard=(p,catId,index)=>{
   const slug=p.title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"");
-  const target=p.href||(p.videoId?"#film/"+catId+"/"+slug:"#work/"+catId);
+  const target=p.href||((p.videoId||p.videoSrc)?"#film/"+catId+"/"+slug:"#work/"+catId);
   let mediaHtml;
   if(p.videoSrc){
    mediaHtml='<video class="category-tile-media" data-src="'+esc(p.videoSrc)+'" muted loop playsinline preload="none"></video>';

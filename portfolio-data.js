@@ -439,6 +439,13 @@ window.PORTFOLIO = {
         {
           "title": "",
           "description": "",
+          "videoSrc": "cgt-20261216030052-5xk6o.mp4",
+          "aspectRatio": "16 / 9",
+          "group": "Fashion / Editorial / Jewellery"
+        },
+        {
+          "title": "",
+          "description": "",
           "image": "openart-image_1796499200889_e65687a5_1796499202139_df566013 (2).png",
           "href": "openart-image_1796499200889_e65687a5_1796499202139_df566013 (2).png",
           "aspectRatio": "3 / 4",
@@ -466,13 +473,6 @@ window.PORTFOLIO = {
           "image": "hf_20261205_204317_4aabd79a-392e-42d7-b4f7-411aa85f6871.png",
           "href": "hf_20261205_204317_4aabd79a-392e-42d7-b4f7-411aa85f6871.png",
           "aspectRatio": "3 / 4",
-          "group": "Fashion / Editorial / Jewellery"
-        },
-        {
-          "title": "",
-          "description": "",
-          "videoSrc": "cgt-20261216030052-5xk6o.mp4",
-          "aspectRatio": "16 / 9",
           "group": "Fashion / Editorial / Jewellery"
         }
       ]

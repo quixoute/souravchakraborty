@@ -446,6 +446,20 @@ window.PORTFOLIO = {
         {
           "title": "",
           "description": "",
+          "videoId": "AJE3QDKt7xk",
+          "aspectRatio": "16 / 9",
+          "group": "Fashion / Editorial / Jewellery"
+        },
+        {
+          "title": "",
+          "description": "",
+          "videoId": "Iy4NCkmHY1Y",
+          "aspectRatio": "16 / 9",
+          "group": "Fashion / Editorial / Jewellery"
+        },
+        {
+          "title": "",
+          "description": "",
           "image": "openart-image_1796499200889_e65687a5_1796499202139_df566013 (2).png",
           "href": "openart-image_1796499200889_e65687a5_1796499202139_df566013 (2).png",
           "aspectRatio": "3 / 4",
